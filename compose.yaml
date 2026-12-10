@@ -1,7 +1,7 @@
 name: whatsapp-support-demo
 
 x-chatwoot: &chatwoot
-  image: chatwoot/chatwoot:v4.19.1-ce@sha256:04895c7bd0550d9e74b45b7202787b56f7ee4e891ebbde0c429c8c32901b97cf
+  image: chatwoot/chatwoot:v4.20.3-ce@sha256:eda5a2836db540b421d9f6ab16b89d6d7efe60e8ebf9e8c7331cc13190a29013
   environment: &chatwoot-env
     NODE_ENV: production
     RAILS_ENV: production
